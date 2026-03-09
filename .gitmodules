@@ -1,0 +1,6 @@
+[submodule "frontend_dotc"]
+	path = frontend_dotc
+	url = https://github.com/IngSoft1-pseudoIngenieros/frontend.git
+[submodule "backend_dotc"]
+	path = backend_dotc
+	url = https://github.com/IngSoft1-pseudoIngenieros/backend.git
